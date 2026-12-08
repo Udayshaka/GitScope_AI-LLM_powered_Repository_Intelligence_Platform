@@ -1,0 +1,29 @@
+
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Temporary files
+temp/
+tmp/
+extracted/
+uploads/
+*.zip
+
+# Generated reports
+GitScope_AI_Analysis_Report.json
+GitScope_AI_Analysis_Report.pdf
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
